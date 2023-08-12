@@ -1,0 +1,17 @@
+{{ define "main" }}
+
+<h1>{{ .Title }}</h1>
+
+{{ with .AlternativeOutputFormats }}
+<p>Output formats:</p>
+
+<ul>
+{{ range . }}
+	<li><a href="{{ .Permalink }}">{{ .MediaType.Type }}</a></li>
+{{ end }}
+</ul>
+{{ end }}
+
+{{ .Content }}
+
+{{ end }}

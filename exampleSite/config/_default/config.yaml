@@ -1,0 +1,8 @@
+title: Example Index Site
+module:
+  imports:
+    - path: github.com/faetools/module-index
+outputs:
+  home:
+    - HTML
+    - JSON # for search
