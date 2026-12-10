@@ -36,3 +36,4 @@ exampleSite/node_modules/
 *.hugo_build.lock
 
 web-assets/
+exampleSite/_vendor/
