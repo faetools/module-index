@@ -1,17 +1,16 @@
 <!DOCTYPE html>
 <head>
-<html lang="{{ .Site.Language.Locale | default "en" }}">
-<title>{{ if .Title }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
-<meta charset="utf-8">
-{{- if or .Description .Site.Params.description }}
-<meta name="description" content="{{ .Description | default .Site.Params.description }}">
-{{- end }}
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-</head>
+	<html lang="{{ .Site.Language.Locale | default "en" }}">
+		<title>{{ if .Title }}{{ .Title }} | {{ end }}{{ .Site.Title }}</title>
+		<meta charset="utf-8">
+		{{- if or .Description .Site.Params.description }}
+			<meta name="description" content="{{ .Description | default .Site.Params.description }}">
+		{{- end }}
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	</head>
 
-
-<body>
-	{{- block "main" . }}{{- end }}
-</body>
+	<body>
+		{{- block "main" . }}{{- end }}
+	</body>
 
 </html>

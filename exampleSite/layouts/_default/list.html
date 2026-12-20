@@ -1,26 +1,24 @@
 {{ define "main" }}
-
 <h1>{{ .Title }}</h1>
 
 {{ with .AlternativeOutputFormats }}
-<p>Output formats:</p>
+	<p>Output formats:</p>
 
-<ul>
-{{ range . }}
-	<li><a href="{{ .Permalink }}">{{ .MediaType.Type }}</a></li>
-{{ end }}
-</ul>
+	<ul>
+		{{ range . }}
+			<li><a href="{{ .Permalink }}">{{ .MediaType.Type }}</a></li>
+		{{ end }}
+	</ul>
 {{ end }}
 
 {{ with .Pages }}
-<h2>Pages:</h2>
-<ul>
-	{{ range . }}
-		<li><a href="{{.RelPermalink}}">{{.Title}}</a></li>
-	{{ end }}
-</ul>
-{{end}}
+	<h2>Pages:</h2>
+	<ul>
+		{{ range . }}
+			<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+		{{ end }}
+	</ul>
+{{ end }}
 
 {{ .Content }}
-
 {{ end }}
