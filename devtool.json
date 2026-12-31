@@ -1,7 +1,7 @@
 {
 	"description": "Hugo module that writes a JSON list of a site's pages with their text, for a search that runs in the browser.",
 	"coverage": 100,
-	"devtoolVersion": "v0.0.0-20261231113559-a23c580c06ed",
+	"devtoolVersion": "v0.0.0-20261231171411-6e3309401186",
 	"kind": "hugo",
 	"reviewed": "2026-12-30T19:06:31Z",
 	"tools": {
